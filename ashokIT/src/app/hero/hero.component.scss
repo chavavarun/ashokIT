@@ -1,0 +1,162 @@
+.hero-section {
+  min-height: 90vh;
+  background: linear-gradient(135deg, #0f1c2e, #0b2545);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 40px 20px;
+
+  .badge-text {
+    background: rgba(255, 255, 255, 0.1);
+    display: inline-block;
+    padding: 8px 20px;
+    border-radius: 25px;
+    margin-bottom: 20px;
+    font-size: 14px;
+  }
+
+  .main-title {
+    font-size: 48px;
+    font-weight: 700;
+
+    .highlight {
+      color: #4dabf7;
+    }
+  }
+
+  .sub-title {
+    font-size: 42px;
+    font-weight: 700;
+    color: #6ea8fe;
+    margin-top: 10px;
+  }
+
+  .description {
+    margin-top: 15px;
+    font-size: 16px;
+    color: #ccc;
+  }
+
+  .buttons {
+    margin-top: 25px;
+
+    .start-btn {
+      background: linear-gradient(90deg, #6ea8fe, #4dabf7);
+      border: none;
+      padding: 12px 25px;
+      margin-right: 15px;
+      font-weight: 600;
+    }
+
+    .book-btn {
+      padding: 12px 25px;
+      font-weight: 600;
+    }
+  }
+
+  .stats {
+    margin-top: 25px;
+    display: flex;
+    justify-content: center;
+    gap: 25px;
+    font-size: 14px;
+    color: #ccc;
+  }
+}
+
+.highlight-bar {
+   text-align: center;
+   h3 {
+     font-size: 24px;
+    font-weight: 700;
+    color: #222;
+    margin: 0;
+   } 
+}
+
+.connect-team {
+   text-align: center; 
+   margin-top: 20px;
+   font-family: Arial, Helvetica, sans-serif;
+   font-size:xx-large;
+   color: darkgreen;
+
+   :hover {
+    color: black;
+   }
+}
+
+.courses-section {
+  margin-top: 40px;
+  margin-bottom: 40px;
+}
+
+.course-card {
+  background: #fff;
+  border-radius: 10px;
+  overflow: hidden;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  transition: 0.3s;
+
+  &:hover {
+    transform: translateY(-5px);
+  }
+
+  .card-top {
+    height: 180px;
+    color: #fff;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    padding: 20px;
+
+    h2 {
+      font-size: 32px;
+      font-weight: 700;
+    }
+
+    p {
+      font-size: 18px;
+    }
+  }
+
+  .card-body {
+    padding: 20px;
+
+    h5 {
+      font-weight: 600;
+      margin-bottom: 10px;
+    }
+
+    p {
+      margin: 0;
+      color: #444;
+    }
+  }
+
+  .card-footer {
+    padding: 15px;
+
+    .btn {
+      border-radius: 8px;
+      font-weight: 500;
+    }
+
+    :hover{
+        color: #222;
+    }
+  }
+}
+
+/* Background gradients */
+.java-bg {
+  background: linear-gradient(135deg, #2b6cb0, #63b3ed);
+}
+
+.ai-bg {
+  background: linear-gradient(135deg, #4c51bf, #805ad5);
+}
+
+.devops-bg {
+  background: linear-gradient(135deg, #f6ad55, #c05621);
+}

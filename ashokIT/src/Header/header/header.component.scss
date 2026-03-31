@@ -1,0 +1,53 @@
+$primary-color: #dc3545;
+$text-color: #333;
+$blue-bar: #1f3556;
+
+.logo-img {
+  height: 50px;   // adjust based on your header size
+  width: auto;
+  object-fit: contain;
+}
+
+.navbar {
+  height: 70px;
+  padding: 0 20px;
+
+  .navbar-brand {
+    font-size: 22px;
+    letter-spacing: 1px;
+  }
+
+  .nav-link {
+    font-weight: 500;
+    color: $text-color !important;
+    margin: 0 8px;
+    transition: 0.3s;
+
+    &:hover {
+      color: $primary-color !important;
+    }
+  }
+
+  .dropdown-menu {
+    border-radius: 8px;
+
+    .dropdown-item {
+      transition: 0.3s;
+
+      &:hover {
+        background-color: #f8f9fa;
+      }
+    }
+  }
+
+  .login-btn {
+    border-radius: 8px;
+    padding: 6px 20px;
+    font-weight: 500;
+  }
+}
+
+.bottom-bar {
+  height: 10px;
+  background-color: $blue-bar;
+}
