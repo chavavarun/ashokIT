@@ -160,3 +160,100 @@
 .devops-bg {
   background: linear-gradient(135deg, #f6ad55, #c05621);
 }
+
+.journey-section {
+  background: #f5f7fb;
+  padding: 60px 20px;
+  margin-top: 50px;
+  text-align: center;
+
+  .journey-title {
+    font-weight: 700;
+    margin-bottom: 10px;
+  }
+
+  .journey-subtitle {
+    color: #666;
+    margin-bottom: 40px;
+  }
+
+  .timeline {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    position: relative;
+    max-width: 1000px;
+    margin: auto;
+
+    &::before {
+      content: "";
+      position: absolute;
+      top: 20px;
+      left: 0;
+      width: 100%;
+      height: 4px;
+      background: linear-gradient(to right, #6c63ff, #00c6ff);
+      z-index: 0;
+    }
+
+    .step {
+      position: relative;
+      text-align: center;
+      width: 23%;
+
+      .circle {
+        width: 45px;
+        height: 45px;
+        border-radius: 50%;
+        border: 3px solid #6c63ff;
+        background: #fff;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        margin: auto;
+        position: relative;
+        z-index: 1;
+      }
+
+      h5 {
+        margin-top: 15px;
+        font-weight: 600;
+      }
+
+      p {
+        font-size: 14px;
+        color: #555;
+      }
+    }
+
+    .active {
+      .circle {
+        background: #28a745;
+        color: #fff;
+        border-color: #28a745;
+      }
+
+      h5 {
+        color: #28a745;
+      }
+    }
+  }
+
+  .start-journey-btn {
+    margin-top: 30px;
+    padding: 12px 30px;
+    font-weight: 600;
+    border-radius: 10px;
+    border: none;
+    background: linear-gradient(90deg, #6c63ff, #00c6ff);
+    color: #fff;
+  }
+}
+
+.card-footer{
+     background: #1f2937;
+  padding: 12px 0;
+  font-size: 14px;
+}
+

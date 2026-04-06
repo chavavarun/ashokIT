@@ -51,3 +51,25 @@ $blue-bar: #1f3556;
   height: 10px;
   background-color: $blue-bar;
 }
+
+.top-bar {
+  background: #1f2937;
+  padding: 12px 0;
+  font-size: 14px;
+
+  .top-center {
+    display: flex;
+    justify-content: center;  
+    align-items: center;
+    flex-wrap: wrap;         
+
+    a {
+      color: #fff;
+      text-decoration: none;
+      margin: 0 15px;
+      font-weight: bold;
+      text-decoration: underline;
+
+    }
+  }
+}
