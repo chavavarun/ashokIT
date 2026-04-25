@@ -1,0 +1,35 @@
+.login-page {
+  height: 90vh;
+  display: flex;
+  align-items: center;
+}
+
+.login-img {
+  max-width: 80%;
+}
+
+.login-form {
+  max-width: 400px;
+  margin: auto;
+
+  h3 {
+    font-weight: 600;
+  }
+
+  input {
+    height: 45px;
+    border-radius: 6px;
+  }
+
+  .login-btn-main {
+    background: #0d2b52;
+    border: none;
+    padding: 10px;
+    border-radius: 6px;
+  }
+
+  a {
+    font-size: 14px;
+    text-decoration: none;
+  }
+}
